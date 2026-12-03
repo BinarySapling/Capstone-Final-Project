@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { Zap, Code2, Trophy, MapPin, CalendarDays, Clock3, Bookmark, Search, X, Menu, ChevronDown, ChevronLeft, Users, Sparkles, Globe2, LayoutDashboard, Compass, LogOut, Plus, Eye, EyeOff, Check, Bell, Settings, Rocket, GraduationCap, CheckCircle2 } from 'lucide-react';
 import './styles.css';
+import './buttons.css';
 import CodingScene from './CodingScene';
 
 const initialEvents = [

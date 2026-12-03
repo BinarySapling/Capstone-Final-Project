@@ -2,6 +2,8 @@
 
 A React + Vite frontend for LPU students to discover campus and inter-college hackathons. Inspired by the supplied dark EasyA references: midnight navy surfaces, violet 3D art, mint actions, oversized typography, and rounded panels.
 
+**Live demo:** [hackorbit-lpu.vercel.app](https://hackorbit-lpu.vercel.app)
+
 ## Run locally
 
 Requires Node.js 20.19+ or 22.12+.
@@ -41,10 +43,11 @@ Typography: Clash Display headings and Satoshi body/UI, loaded from Fontshare wi
 ## Hosting and repository
 
 - Production: https://hackorbit-lpu.vercel.app
-- Repository: https://github.com/BinarySapling/Capstone-Final-Project
+- Original repository: https://github.com/mayankchaudharyyy/Capstone-Final-Project
+- Deployment source: https://github.com/BinarySapling/Capstone-Final-Project
 - Framework: Vite + React, project root at the repository root.
 - Vercel build: `npm ci`, then `npm run build`; publish `dist`.
-- Production branch: `main`. This repository is connected to Vercel; future pushes to `main` deploy automatically.
+- Production branch: `main` in the deployment source above. Pushes to that branch deploy automatically to Vercel.
 
 ## Interactive hero and logo
 
