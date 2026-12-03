@@ -23,3 +23,5 @@ main:focus{outline:none}.nav-links button,.text-btn,.text-link,.btn,.card-action
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 
 .brand-logo{width:44px;height:44px;object-fit:contain;flex-shrink:0;margin-right:7px;transform:scale(1.15)}.sidebar .brand-logo{width:38px;height:38px}footer .brand-logo{width:38px;height:38px}@media(max-width:700px){.navbar .brand-logo{width:34px;height:34px;margin-right:5px}}
+
+.scene-caption{bottom:0;left:42%}@media(min-width:701px) and (max-width:1200px){.hero-copy{max-width:50%}.hero h1{font-size:clamp(34px,4.3vw,52px)}.hero-visual.hero-visual-three{right:-2%;width:52%;top:75px;bottom:100px}.hero-visual-three .scene-caption{display:none}.hero-visual-three .scene-motion-toggle{bottom:0;right:12%}}@media(max-width:700px){.scene-caption{bottom:40px;left:50%}}
