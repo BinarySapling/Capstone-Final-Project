@@ -45,3 +45,9 @@ Typography: Clash Display headings and Satoshi body/UI, loaded from Fontshare wi
 - Framework: Vite + React, project root at the repository root.
 - Vercel build: `npm ci`, then `npm run build`; publish `dist`.
 - Production branch: `main`. This repository is connected to Vercel; future pushes to `main` deploy automatically.
+
+## Interactive hero and logo
+
+The landing hero uses a lazy-loaded Three.js scene (`src/CodingScene.jsx`) with a modeled student, animated typing, illuminated laptop, floating code tiles, an orbit, and pointer parallax. Geometry and textures are created locally. Animation can be paused, respects reduced-motion preferences, and stops rendering when offscreen or the browser tab is hidden. Geometry, textures, materials, observers, and animation resources are released on navigation. The original hero artwork is retained as a fallback if WebGL is unavailable.
+
+The new transparent logo is `public/images/hackorbit-logo.png`; the generation prompt is recorded in `LOGO-PROMPT.md`. It is applied through the shared brand component and favicon.
