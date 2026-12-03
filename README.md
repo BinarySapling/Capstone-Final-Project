@@ -44,4 +44,4 @@ Typography: Clash Display headings and Satoshi body/UI, loaded from Fontshare wi
 - Repository: https://github.com/BinarySapling/Capstone-Final-Project
 - Framework: Vite + React, project root at the repository root.
 - Vercel build: `npm ci`, then `npm run build`; publish `dist`.
-- Production branch: `main`. After connecting this repository in Vercel’s Git settings, future pushes deploy automatically.
+- Production branch: `main`. This repository is connected to Vercel; future pushes to `main` deploy automatically.
