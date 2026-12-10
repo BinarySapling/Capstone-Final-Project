@@ -1,4 +1,4 @@
-# HackOrbit — Capstone Final Project
+# UniRise — Capstone Final Project
 
 A React + Vite frontend for LPU students to discover campus and inter-college hackathons. Inspired by the supplied dark EasyA references: midnight navy surfaces, violet 3D art, mint actions, oversized typography, and rounded panels.
 
@@ -53,4 +53,4 @@ Typography: Clash Display headings and Satoshi body/UI, loaded from Fontshare wi
 
 The landing hero uses a lazy-loaded Three.js scene (`src/CodingScene.jsx`) with a modeled student, animated typing, illuminated laptop, floating code tiles, an orbit, and pointer parallax. Geometry and textures are created locally. Animation can be paused, respects reduced-motion preferences, and stops rendering when offscreen or the browser tab is hidden. Geometry, textures, materials, observers, and animation resources are released on navigation. The original hero artwork is retained as a fallback if WebGL is unavailable.
 
-The new transparent logo is `public/images/hackorbit-logo.png`; the generation prompt is recorded in `LOGO-PROMPT.md`. It is applied through the shared brand component and favicon.
+The new transparent logo is `public/images/unirise-logo.png`; the generation prompt is recorded in `UNIRISE-LOGO.md`. It is applied through the shared brand component and favicon.

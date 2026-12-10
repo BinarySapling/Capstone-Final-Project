@@ -114,7 +114,7 @@ export default function TechObject({ variant = 'core', className = '' }) {
   }, [variant]);
   return <div className={'tech-object ' + className} data-scene-state={status}>
     <div ref={host} className="tech-canvas" role="img" aria-label={'3D ' + descriptions[variant]}/>
-    {status === 'loading' && <OrbitLoader compact label="Assembling the orbit"/>}
+    {status === 'loading' && <OrbitLoader compact label="Assembling the scene"/>}
     {status === 'fallback' && <div className="tech-fallback" role="img" aria-label={descriptions[variant]}><i/><i/><span>{variant === 'trophy' ? '♜' : variant === 'cube' ? '⌘' : '✳'}</span></div>}
     {status === 'ready' && <button className="scene-motion-toggle" aria-pressed={paused} onClick={() => { motion.current = !motion.current; setPaused(motion.current); redraw.current(); }}>{paused ? <Play size={13}/> : <Pause size={13}/>} {paused ? 'Resume motion' : 'Pause motion'}</button>}
     <span className="object-caption" aria-hidden="true">{variant === 'network' ? 'BETTER, CONNECTED.' : variant === 'trophy' ? 'BUILT TO STAND OUT.' : variant === 'cube' ? 'A LITTLE CURIOUS CODE.' : 'IDEAS IN MOTION.'}</span>
