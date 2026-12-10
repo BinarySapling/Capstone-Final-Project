@@ -1,4 +1,4 @@
-# HackOrbit frontend pages
+# UniRise frontend pages
 
 All routes use hash navigation so they work on a static Vercel deployment without server rewrites.
 

@@ -4,7 +4,7 @@ export function scrollToSection(id, block = 'start') {
   document.getElementById(id)?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block });
 }
 
-export function OrbitLoader({ label = 'Finding your orbit', compact = false }) {
+export function OrbitLoader({ label = 'Getting UniRise ready', compact = false }) {
   return <div className={'orbit-loader ' + (compact ? 'compact' : '')} role="status"><div className="loader-orbits" aria-hidden="true"><i/><i/><span>✳</span></div><span>{label}<span aria-hidden="true">_</span></span><span className="loader-track" aria-hidden="true"/></div>;
 }
 
@@ -45,7 +45,7 @@ export class AppBoundary extends Component {
   static getDerivedStateFromError() { return { failed: true }; }
   componentDidCatch() { document.getElementById('boot-loader')?.remove(); }
   render() {
-    if (this.state.failed) return <main id="main" className="recovery-screen"><span className="eyebrow">A SMALL DETOUR</span><h1>Let’s reconnect your orbit.</h1><p>A page could not finish loading. Your browser’s saved demo activity is still here.</p><button className="btn primary" onClick={() => location.reload()}>Reload HackOrbit</button><a href="#/" onClick={() => this.setState({ failed: false })}>Return home</a></main>;
+    if (this.state.failed) return <main id="main" className="recovery-screen"><span className="eyebrow">A SMALL DETOUR</span><h1>Let’s get you rising again.</h1><p>A page could not finish loading. Your browser’s saved demo activity is still here.</p><button className="btn primary" onClick={() => location.reload()}>Reload UniRise</button><a href="#/" onClick={() => this.setState({ failed: false })}>Return home</a></main>;
     return this.props.children;
   }
 }
